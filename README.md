@@ -103,7 +103,6 @@ Accuracy: 0.81
 - This implementation is for educational purposes and may not be optimized for large datasets.
 - No pruning or regularization is included, so the tree may overfit on small datasets.
 - For production use or large datasets, consider using libraries like scikit-learn.
-```
 
 ## 📊 Example Dataset Format (`train.csv`)
 | Name                                   | Age | Target |
